@@ -1,0 +1,21 @@
+# This file keeps the Docker build context small and clean by excluding everything
+# the image doesn't need at runtime.
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+.git/
+.gitignore
+.idea/
+.vscode/
+tests/
+benchmarks/
+meme_images/
+*.md
+Dockerfile
+.dockerignore

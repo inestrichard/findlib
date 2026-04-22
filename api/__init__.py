@@ -1,0 +1,1 @@
+"""FastAPI application exposing the FINd hasher over HTTP."""
