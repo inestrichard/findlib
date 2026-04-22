@@ -114,7 +114,7 @@ The suite covers:
   identical uploads.
 - The `/compare` endpoint returns HTTP 400 for non-image payloads.
 
-## Development notes
+## Further notes
 
 ### Why FINd is implemented with two classes
 
